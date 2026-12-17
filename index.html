@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#183c2b">
+  <meta name="description" content="Ein kleiner Endless Runner mit einer billiardgrünen Simson S51.">
+  <title>Simson S51 – Ausfahrt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <p class="eyebrow">Zweitakt. Landstraße. Freiheit.</p>
+      <h1>SIMSON <span>S51</span></h1>
+      <p class="subtitle">Eine kleine Ausfahrt ins Grüne</p>
+    </header>
+
+    <section class="game-box" aria-label="Simson S51 Fahrspiel">
+      <div class="score-row" aria-live="polite">
+        <span>BESTE RUNDE <span id="highscore">00000</span></span>
+        <span>STRECKE <span id="score">00000</span></span>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game" width="900" height="260" aria-label="Spielszene mit einer grünen Simson S51 auf einer Landstraße"></canvas>
+        <div class="overlay" id="message">
+          <div class="message-card">
+            <p class="card-kicker">Dein Moped wartet</p>
+            <h2 id="message-title">Simson S51</h2>
+            <p id="message-text">Bereit für eine Runde über die Landstraße?</p>
+            <button id="start-button" type="button">LOSFAHREN</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mobile-controls" aria-label="Spielsteuerung">
+      <button id="jump-button" type="button" aria-label="Mit der Simson springen">⬆ SPRINGEN</button>
+      <button id="duck-button" type="button" aria-label="Auf der Simson ducken">⬇ DUCKEN</button>
+    </section>
+
+    <p class="help">Am PC: Leertaste oder ↑ zum Springen · ↓ zum Ducken</p>
+    <p class="signature">S51 · ZWEITAKTER · LANDSTRASSE</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
